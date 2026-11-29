@@ -1,23 +1,22 @@
-In diesem Projekt wird eine Art Geometriedash auf den Arduino gebracht
+# UNO-Dash
 
+In diesem Projekt wird eine Art Geometrie Dash auf den Arduino gebracht.  
+  
+Leider gibt es meinen exakten Buzzer nicht für Fritzing, deshalb habe ich in Fritzing einen ähnlichen verwendet.  
+  
+Link um den Buzzer zu kaufen: https://ebay.io/m/bHPEcf  
+Link zum Fritzing Add-on: https://arduinomodules.info/download/ky-012-active-buzzer-module-zip-file/  
 
-Leider gibt es meinen exagten buzzer nicht für Fritzing deshalb habe ich einen ähnlichen genommen
-
-Link um den Buzzer zu kaufen:https://ebay.io/m/bHPEcf
-Link zum fritzing add-on:https://arduinomodules.info/download/ky-012-active-buzzer-module-zip-file/
-
-
-
-Version Beta 0.1:
-
--Boden 
--Spieler
--Spielprinzib
-
-
-
-Version Beta 0.2:
-
--Sound
--Aktualisierte Fritzing-Datei
+    
+### Version Beta 0.1:  
+  
+- Boden   
+- Spieler  
+- Spielprinzib
+    
+  
+### Version Beta 0.2:
+  
+- Sound  
+- Aktualisierte Fritzing-Datei  
 
