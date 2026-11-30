@@ -18,5 +18,11 @@ Link zum Fritzing Add-on: https://arduinomodules.info/download/ky-012-active-buz
 ### Version Beta 0.2:
   
 - Sound  
-- Aktualisierte Fritzing-Datei  
-
+- Aktualisierte Fritzing-Datei
+    
+## Version 1.0
+  
+- Levelende
+- algemeine Anpassung von Einstellung:
+-   Levelgeschwindigkeit
+-   Zeit ohne 2 Pixel hohe hindernisse
